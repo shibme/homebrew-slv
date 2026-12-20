@@ -1,9 +1,9 @@
 cask "slv" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.26.1"
-  sha256 arm:   "0ae224163abfbddec4cb4e89977c7fa71fb3ec44512ab6261481c3909212ff0f",
-         intel: "820ae1d4439fed475deda9e0fe10ddb5ed6e2f4798a7e1b29f0efe30e543ee72"
+  version "0.26.2"
+  sha256 arm:   "527a87a3f9a4260508e721e571f8d8f1a7a7ec4851169064d620713d1ddd0c90",
+         intel: "5acc5992cdf722b7725f2d5eeca1ac592fada9de265b3e94ea171806335e7e92"
 
   url "https://github.com/shibme/slv/releases/download/v#{version}/slv_darwin_#{arch}.zip"
   name "SLV"
@@ -16,7 +16,9 @@ cask "slv" do
   end
 
   binary "slv"
-  generate_completions_from_executable(bin/"slv", shell_parameter_format: :cobra)
+  bash_completion "completions/slv.bash"
+  zsh_completion "completions/_slv"
+  fish_completion "completions/slv.fish"
 
   preflight_steps do
     on_macos do
