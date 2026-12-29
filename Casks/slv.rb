@@ -1,9 +1,9 @@
 cask "slv" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.31.1"
-  sha256 arm:   "45d9ec73cfb812a7e6abc7dcaac561124195f79001bc26d27fecc19e2290873e",
-         intel: "23aeaf3614c09183b788bc278d674dd9cb994ec2ecfca3cd3f262b91c8bd850e"
+  version "0.31.2"
+  sha256 arm:   "c07faa410d8e34439ac71e354b2d4febda830b43680db736a177ebcbc59901f5",
+         intel: "96d5e299bff821043677c753fb74a04cf8a2d1a6627232bff74b3b71e2fedb8e"
 
   url "https://github.com/shibme/slv/releases/download/v#{version}/slv_darwin_#{arch}.zip"
   name "SLV"
